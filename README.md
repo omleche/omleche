@@ -1,27 +1,70 @@
-## Hi, I am Olga! 👋
+<!-- GitHub profile README for omleche/omleche. Copy this file and the assets/ folder into that repo.
+     Images are rendered by `npm run cards -- github` in the GeekCow site repo (marketing/tools/render-cards.mjs). -->
 
+<p align="center">
+  <img src="assets/header.png" width="100%" alt="Olga Molina, illustrated portrait. I keep your people unblocked. IT support and cybersecurity, Weesp, near Amsterdam.">
+</p>
 
-# 💫 About Me:
-<br>Good news for you, as a Full Stack Developer and Cybersecurity Specialist, I bring to the table my experience as a Product Designer and UX - UI design advisor.<br>🌱 My diverse background includes building digital platforms for entrepreneurs, integrating visual storytelling, and ensuring a seamless user journey across complex systems, going through understanding your business and goals, expressing it visually on Figma and generating MVP’s in Lovable, including modern CI/CD practices where I focus not only on the tech stack but also on the information architecture and security ( 🔭 focus on GDPR and NIS compliance ). <br><br> 🤔 My focus? Building digital experiences that are responsive, intuitive, and secure while enjoying the challenge of fast-paced projects, problem-solving, and teamwork.<br><br>📫 Do you want to know more about me? Don't hesitate lets connect and send me a DM.
+<p align="center">
+  <a href="https://www.geekcow.com/olga"><img src="https://img.shields.io/badge/Profile_%26_CVs-geekcow.com%2Folga-003e5b?style=for-the-badge" alt="Profile and CVs on geekcow.com/olga"></a>
+  <a href="https://www.linkedin.com/in/olgamolinaleche/"><img src="https://img.shields.io/badge/LinkedIn-olgamolinaleche-256af4?style=for-the-badge" alt="LinkedIn: olgamolinaleche"></a>
+  <a href="mailto:omolina@geekcowsd.com"><img src="https://img.shields.io/badge/Email-omolina%40geekcowsd.com-141414?style=for-the-badge" alt="Email: omolina@geekcowsd.com"></a>
+</p>
 
+## Hi, I'm Olga 👋
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/olgamolinaleche) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/olgamolinaleche/) 
+When tech gets in someone's way, I find the problem, fix it or find a workaround, explain it in plain words and write it down so it stays fixed.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Mantine](https://img.shields.io/badge/Mantine-ffffff?style=for-the-badge&logo=Mantine&logoColor=339af0) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=omleche&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=omleche&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=omleche&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+Microsoft SC-900 certified, with a developer's sense of how software breaks.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=omleche&theme=transparent&no-frame=true&no-bg=true&margin-w=4)
+- 📍 **Based in** Amsterdam. On-site or hybrid in the Randstad, or remote.
+- 🗣️ **Languages**: Spanish (native), English (fluent), Dutch (A2, still learning).
+- 🤝 **Ways to hire me**: a payroll role on your service desk or IT team, or freelance.
+- 🐮 **Part of** [GeekCow Creative Studio](https://www.geekcow.com), Amsterdam.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center"><img src="assets/title-skills.png" width="100%" alt="What I bring to your team"></p>
 
----
-[![](https://visitcount.itsvg.in/api?id=omleche&icon=0&color=12)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="assets/skills.png" width="100%" alt="Skills by group. User support: first and second line; chat, email and in person; ticketing; bug reproduction; knowledge-base articles; plain-language explanations. Identity and security: Microsoft SC-900; Google Cybersecurity Certificate; identity and access basics; secure offboarding; GDPR / AVG awareness. Workplace IT: Windows 10/11 deployment; BitLocker, UEFI, drivers; hardware diagnostics; Microsoft 365 and SharePoint; joiners and leavers; IT asset management. Software and systems: JavaScript, TypeScript; React, Node.js; REST APIs; MongoDB and SQL; testing and debugging; Git and GitHub. Ways of working: AI-assisted workflows (Claude, Lovable, V0); calm under pressure; accuracy and detail; learning new tools fast; teamwork.">
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-141414?style=for-the-badge&logo=javascript&logoColor=ffc803" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-256af4?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-003e5b?style=for-the-badge&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-137a3e?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/MongoDB-137a3e?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Git-f42536?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Google_Workspace-256af4?style=for-the-badge&logo=google&logoColor=white" alt="Google Workspace">
+  <img src="https://img.shields.io/badge/Microsoft_365-003e5b?style=for-the-badge" alt="Microsoft 365">
+  <img src="https://img.shields.io/badge/Windows_10%2F11-003e5b?style=for-the-badge" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Claude-141414?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+</p>
+
+<p align="center"><img src="assets/title-certs.png" width="100%" alt="Certified, and still learning"></p>
+
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/en-gb/OlgaMolina-5685/A2188580B7A4D0EE?sharingId=20F8CDF770E70F42"><img src="assets/microsoft-sc-900.svg" height="120" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900). Verify on Microsoft Learn"></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/6b42ed36-dd07-4f0e-a710-b94c49543def/public_url"><img src="assets/google-cybersecurity.png" height="120" alt="Google Cybersecurity Professional Certificate. Verify on Credly"></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/3d987ed7-ec90-4c8e-b5c4-1a3fcd212470/public_url"><img src="assets/isc2-candidate.png" height="120" alt="ISC2 Candidate. Verify on Credly"></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/570653b1-3573-48a7-9360-61e004e38775/public_url"><img src="assets/mongodb-ai-agents.png" height="120" alt="Building AI Agents with MongoDB. Verify on Credly"></a>
+</p>
+
+<p align="center"><sub>Click a badge to verify it. Next up: <b>AWS Certified Cloud Practitioner</b> (in progress, 2026).</sub></p>
+
+<p align="center"><img src="assets/title-work.png" width="100%" alt="Work with me directly"></p>
+
+Looking for help on your service desk or IT team? The **CV finder** on my profile asks what you need and gives you the CV that fits: [geekcow.com/olga](https://www.geekcow.com/olga).
+
+Need a website, an app or an AI agent built instead? That is the studio: [geekcow.com](https://www.geekcow.com).
+
+<br>
+
+<p align="center">
+  <a href="https://www.geekcow.com"><img src="assets/geekcow-logo-full.png" width="220" alt="GeekCow Creative Studio"></a>
+  <br>
+  <sub>Part of GeekCow Creative Studio · Amsterdam · English & Español</sub>
+</p>

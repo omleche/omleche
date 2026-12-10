@@ -2,7 +2,7 @@
      Images are rendered by `npm run cards -- github` in the GeekCow site repo (marketing/tools/render-cards.mjs). -->
 
 <p align="center">
-  <img src="assets/header.png" width="100%" alt="Olga Molina, illustrated portrait. I keep your people unblocked. IT support and cybersecurity, Weesp, near Amsterdam.">
+  <img src="assets/header.png" width="100%" alt="Olga Molina, illustrated portrait. I keep your people unblocked. IT support and cybersecurity, based in Amsterdam.">
 </p>
 
 <p align="center">
